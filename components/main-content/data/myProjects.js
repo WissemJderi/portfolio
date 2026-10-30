@@ -2,8 +2,6 @@ import { FaPython, FaReact } from "react-icons/fa";
 import { RiTailwindCssFill } from "react-icons/ri";
 import {
   SiCloudinary,
-  SiNestjs,
-  SiPostgresql,
   SiExpress,
   SiFramer,
   SiMongodb,
@@ -16,23 +14,6 @@ import {
 } from "react-icons/si";
 
 export const myProjects = [
-  {
-    projectName: "Ashab Assamourah Academy",
-    subTitle: "Ongoing — a production codebase I didn't write",
-    projectDescription:
-      "An online Quran-teaching platform with live classes, a shared whiteboard and lesson recording. I maintain the backend — bug fixes and new features in a 90,000-line NestJS and PostgreSQL codebase I didn't write.",
-    techStack: (
-      <div className="flex flex-row gap-3 my-2">
-        <SiNestjs color="white" size={25} />
-        <SiTypescript color="white" size={25} />
-        <SiPostgresql color="white" size={25} />
-      </div>
-    ),
-    imageSrc: "ashab_assamourah_screenshot.png",
-    imageAlt: "Screenshot of the Ashab Assamourah Academy platform",
-    liveDemo: "https://ashabassamourah-academy.cloud/",
-    featured: true,
-  },
   {
     projectName: "Pwnfolio",
     projectDescription:
